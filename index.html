@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tasty and Creamy Tomato Soup</title>
+
+  <!-- Header font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rouge+Script&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- HERO -->
+  <header class="hero" role="banner">
+    <div class="container hero__content">
+      <h1 class="title">Tasty and Creamy Tomato Soup</h1>
+      <p class="hero__subtitle">
+        <span class="subtitle-pill">Simple, comforting, bright with basil and cream</span>
+      </p>
+    </div>
+  </header>
+
+  <!-- NAV (dropdown menu with hamburger stripes) -->
+  <nav class="nav-dropdown" aria-label="Page navigation">
+    <div class="container nav-dropdown__inner">
+      <details class="nav-dropdown__details">
+        <summary class="nav-dropdown__summary" aria-label="Open navigation menu">
+          <span class="nav-dropdown__icon" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span class="nav-dropdown__label">Menu</span>
+        </summary>
+
+        <div class="nav-dropdown__panel">
+          <a href="#recipe-info">Recipe Info</a>
+          <a href="#why-ingredients">Why These Ingredients</a>
+          <a href="#ingredients">What You Need To Make This Recipe</a>
+          <a href="#nutrition">Nutrition Information (6 servings)</a>
+          <a href="#shopping">Shopping Checklist</a>
+          <a href="#how-to-make">How To Make It</a>
+          <a href="#pro-tips">PRO TIPS FOR MAKING THIS RECIPE</a>
+          <a href="#video">Watch The Video</a>
+          <a href="#more-recipes">More Recipes</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </details>
+    </div>
+  </nav>
+
+  <div class="page-shell">
+    <aside class="ad-slot ad-slot--left" aria-hidden="true"></aside>
+
+    <main class="container" role="main">
+
+      <!-- PHOTO + QUOTE -->
+      <section class="section" id="photo">
+        <div class="card card--rounded">
+          <figure class="figure">
+            <img
+              class="soup-photo photo--pink no-hover"
+              src="https://images.unsplash.com/photo-1629978444632-9f63ba0eff47?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Tomato soup in a bowl"
+              loading="lazy"
+            />
+          </figure>
+
+          <div class="photo-description">
+            <blockquote class="quote">
+              <p>
+                “Try this creamy tomato soup recipe with a few pantry staples and easy steps! With plenty of bright
+                tomato flavor balanced with fresh basil and a swirl of cream, this tomato soup is comforting and cozy
+                for chilly nights.”
+                <span class="quote-dash"> — </span>
+                <a class="quote-author-link" href="https://preppykitchen.com/meet-john/" target="_blank" rel="noopener noreferrer">
+                  John Kanell
+                </a>
+              </p>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- RECIPE INFO -->
+      <section class="section" id="recipe-info">
+        <div class="section__label">
+          <span class="section__labelText">Recipe Info</span>
+        </div>
+
+        <div class="card">
+          <div class="recipe-info-grid table-3d" aria-label="Recipe information">
+            <div class="info-card"><div class="info-top">⏱️ Prep Time</div><div class="info-bottom">10 minutes</div></div>
+            <div class="info-card"><div class="info-top">🔥 Cook Time</div><div class="info-bottom">1 hour</div></div>
+            <div class="info-card"><div class="info-top">🧾 Total Time</div><div class="info-bottom">1 hour 10 minutes</div></div>
+            <div class="info-card"><div class="info-top">🍽️ Servings</div><div class="info-bottom">6 servings</div></div>
+            <div class="info-card"><div class="info-top">⚡ Calories</div><div class="info-bottom">261 kcal</div></div>
+            <div class="info-card"><div class="info-top">👨‍🍳 Author</div><div class="info-bottom">John Kanell</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY THESE INGREDIENTS -->
+      <section class="section" id="why-ingredients">
+        <div class="section__label">
+          <span class="section__labelText">Why These Ingredients</span>
+        </div>
+
+        <div class="card">
+          <div class="why-grid table-3d">
+            <p><strong>Olive oil and butter</strong> — add richness and flavor; oil helps keep butter from burning.</p>
+            <p><strong>Aromatics</strong> — sautéed onion and garlic build layers of flavor and fragrance.</p>
+            <p><strong>Tomatoes</strong> — canned whole peeled tomatoes make a thick, tomato-rich soup.</p>
+            <p><strong>Water or chicken stock</strong> — stock adds extra depth; water works in a pinch.</p>
+            <p><strong>Sugar</strong> — balances acidity and enhances tomato flavor (optional).</p>
+            <p><strong>Heavy cream</strong> — adds decadence and softens tomato acidity.</p>
+            <p><strong>Fresh basil</strong> — a bright, herbal finishing touch.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- INGREDIENTS + CALCULATOR -->
+      <section class="section" id="ingredients">
+        <div class="section__label">
+          <span class="section__labelText">What You Need To Make This Recipe</span>
+        </div>
+
+        <div class="card">
+          <!-- Calculator -->
+          <div class="calculator table-3d">
+            <div class="calculator__head">
+              <span class="calculator__headText">Portion Calculator</span>
+            </div>
+
+            <div class="calculator__body">
+              <label class="calculator__label" for="servingsSelect">Servings</label>
+              <select id="servingsSelect" class="calculator__select" aria-label="Select servings">
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6" selected>6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+                <option value="12">12</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="two-col two-col--ingredients">
+            <div class="two-col__left">
+              <table class="ingredients-table ingredients-table--bold table-3d" aria-label="Ingredients table">
+                <tbody>
+                  <tr><td data-ingredient="oil"></td></tr>
+                  <tr><td data-ingredient="butter"></td></tr>
+                  <tr><td data-ingredient="onion"></td></tr>
+                  <tr><td data-ingredient="garlic"></td></tr>
+                  <tr><td data-ingredient="tomatoes"></td></tr>
+                  <tr><td data-ingredient="stock"></td></tr>
+                  <tr><td data-ingredient="sugar"></td></tr>
+                  <tr><td data-ingredient="pepper"></td></tr>
+                  <tr><td data-ingredient="salt"></td></tr>
+                  <tr><td data-ingredient="cream"></td></tr>
+                  <tr><td data-ingredient="basil"></td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <aside class="two-col__right" aria-label="Equipment">
+              <div class="equipment-block equipment-block--full table-3d">
+                <div class="equipment-title">Equipment</div>
+                <ul class="equipment-list">
+                  <li>Dutch oven</li>
+                  <li>Immersion blender</li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- NUTRITION (between calculator and shopping checklist) -->
+      <section class="section" id="nutrition">
+        <div class="section__label">
+          <span class="section__labelText">Nutrition Information (6 servings)</span>
+        </div>
+
+        <div class="card">
+          <p class="nutrition">
+            Calories: <strong>261kcal</strong> | Carbohydrates: <strong>16g</strong> | Protein: <strong>3g</strong> |
+            Fat: <strong>22g</strong> | Saturated Fat: <strong>10g</strong> | Polyunsaturated Fat: <strong>1g</strong> |
+            Monounsaturated Fat: <strong>9g</strong> | Trans Fat: <strong>0.2g</strong> | Cholesterol: <strong>44mg</strong> |
+            Sodium: <strong>394mg</strong> | Potassium: <strong>568mg</strong> | Fiber: <strong>3g</strong> |
+            Sugar: <strong>10g</strong> | Vitamin A: <strong>865IU</strong> | Vitamin C: <strong>27mg</strong> |
+            Calcium: <strong>117mg</strong> | Iron: <strong>3mg</strong>
+          </p>
+        </div>
+      </section>
+
+      <!-- SHOPPING CHECKLIST -->
+      <section class="section" id="shopping">
+        <div class="section__label">
+          <span class="section__labelText">Shopping Checklist</span>
+        </div>
+
+        <div class="card">
+          <div class="checklist table-3d" role="group" aria-label="Shopping checklist">
+            <label class="check-item"><input type="checkbox"><span data-check="oil"></span></label>
+            <label class="check-item"><input type="checkbox"><span data-check="butter"></span></label>
+            <label class="check-item"><input type="checkbox"><span data-check="onion"></span></label>
+            <label class="check-item"><input type="checkbox"><span data-check="garlic"></span></label>
+            <label class="check-item"><input type="checkbox"><span data-check="tomatoes"></span></label>
+            <label class="check-item"><input type="checkbox"><span data-check="stock"></span></label>
+
+            <label class="check-item"><input type="checkbox"><span data-check="sugar"></span></label>
+            <label class="check-item"><input type="checkbox"><span data-check="pepper"></span></label>
+            <label class="check-item"><input type="checkbox"><span data-check="salt"></span></label>
+            <label class="check-item"><input type="checkbox"><span data-check="cream"></span></label>
+            <label class="check-item"><input type="checkbox"><span data-check="basil"></span></label>
+
+            <div class="check-item check-item--spacer" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW TO MAKE IT -->
+      <section class="section" id="how-to-make">
+        <div class="section__label">
+          <span class="section__labelText">How To Make It</span>
+        </div>
+
+        <div class="card">
+          <ol class="steps">
+            <li class="step table-3d">
+              <div class="step-text">
+                <strong>1.</strong> Using a sharp knife, peel and chop a yellow onion.
+              </div>
+              <img class="step-photo photo--pink" src="https://images.unsplash.com/photo-1690944250252-71a40fa6fccf?q=80&w=1738&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Chopping onion" loading="lazy">
+            </li>
+
+            <li class="step table-3d">
+              <div class="step-text">
+                <strong>2.</strong> Combine olive oil and butter in a large pot or Dutch oven over medium heat until butter melts.
+                Add onion; cook ~8 minutes, stirring frequently. Add garlic and cook ~5 minutes until fragrant and lightly browned.
+              </div>
+              <div class="step-photos">
+                <img class="step-photo photo--pink" src="https://images.unsplash.com/photo-1552592074-ea7a91b851b3?q=80&w=1064&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Cooking in a pot" loading="lazy">
+                <img class="step-photo photo--pink" src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Garlic being cooked" loading="lazy">
+              </div>
+            </li>
+
+            <li class="step table-3d">
+              <div class="step-text">
+                <strong>3.</strong> Add the canned whole tomatoes to the pot. Swirl a little stock or water in the cans and pour it in.
+              </div>
+              <img class="step-photo photo--pink" src="https://plus.unsplash.com/premium_photo-1725902075652-837a57b4f4d9?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Adding tomatoes" loading="lazy">
+            </li>
+
+            <li class="step table-3d">
+              <div class="step-text">
+                <strong>4.</strong> Add the rest of the stock (or water). Stir in sugar and pepper. Bring to a boil, then simmer ~30 minutes.
+              </div>
+              <img class="step-photo photo--pink step-photo--bottom-focus" src="https://images.unsplash.com/photo-1518737003272-dac7c4760d5e?q=80&w=776&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Simmering soup" loading="lazy">
+            </li>
+
+            <li class="step table-3d">
+              <div class="step-text">
+                <strong>5.</strong> Remove from heat. Use an immersion blender to pulse until your desired consistency is reached. Add salt if needed.
+              </div>
+              <img class="step-photo photo--pink" src="https://images.unsplash.com/photo-1577495917765-9497a0de7caa?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Blending soup" loading="lazy">
+            </li>
+
+            <li class="step table-3d">
+              <div class="step-text">
+                <strong>6.</strong> Stir in heavy cream and serve immediately, topped with chopped fresh basil.
+              </div>
+              <img class="step-photo photo--pink" src="https://images.unsplash.com/photo-1663258340219-8b16ed365e06?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Serving tomato soup" loading="lazy">
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- PRO TIPS -->
+      <section class="section" id="pro-tips">
+        <div class="section__label">
+          <span class="section__labelText">PRO TIPS FOR MAKING THIS RECIPE</span>
+        </div>
+
+        <div class="card">
+          <ul class="protips table-3d">
+            <li>Don’t use a high-speed blender. Blending olive oil at high speed can make it bitter. If needed, use a gentler method or different fat.</li>
+            <li>Use a non-reactive pot. Stainless steel or enamel-coated cookware avoids metallic flavors.</li>
+            <li>Turn it into tomato basil soup: add ~10 basil leaves after turning off heat, then pulse.</li>
+            <li>For a lighter soup: use half-and-half or reduce the heavy cream.</li>
+            <li>Make it vegan: skip butter, use more olive oil or vegan butter, swap chicken broth for vegetable broth, and use coconut milk.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- VIDEO -->
+      <section class="section" id="video">
+        <div class="section__label">
+          <span class="section__labelText">Watch The Video</span>
+        </div>
+
+        <div class="card">
+          <div class="video table-3d">
+            <iframe
+              id="ytPlayer"
+              loading="lazy"
+              src="https://www.youtube.com/embed/szjZ3vqwyXE"
+              title="Tomato Soup Recipe Video"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <p id="videoFallback" class="video-fallback">
+            Video not playing? Watch on YouTube:
+            <a href="https://youtu.be/szjZ3vqwyXE?si=VQtp1MiH9C8p0nrp" target="_blank" rel="noopener noreferrer">
+              Open the video
+            </a>
+          </p>
+        </div>
+      </section>
+
+      <!-- MORE RECIPES -->
+      <section class="section" id="more-recipes">
+        <a class="sectionLink" href="https://preppykitchen.com/recipes/" target="_blank" rel="noopener noreferrer">
+          <div class="section__label">
+            <span class="section__labelText">More recipes</span>
+          </div>
+        </a>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <details class="faq-root table-3d">
+          <summary class="faq-root__summary" aria-label="Toggle FAQ">
+            <div class="section__label">
+              <span class="section__labelText">
+                FAQ <span class="faq-arrow-inline" aria-hidden="true">▾</span>
+              </span>
+            </div>
+          </summary>
+
+          <div class="card">
+            <div class="faq">
+              <details class="table-3d">
+                <summary>Best tomatoes to use for this soup</summary>
+                <p>
+                  Canned tomatoes are convenient and consistent year-round. San Marzano are great for deep flavor, but use what you love.
+                  If your can is less flavorful, add about a tablespoon of tomato paste per can.
+                </p>
+              </details>
+
+              <details class="table-3d">
+                <summary>How to serve it</summary>
+                <p>
+                  Serve with grilled cheese, toasted sourdough, garlic bread, croutons, bacon bits, and shredded cheddar cheese.
+                </p>
+              </details>
+
+              <details class="table-3d">
+                <summary>How do you store leftovers?</summary>
+                <p>
+                  Cool completely, then store airtight (glass preferred). Refrigerate up to 4 days. Reheat gently over medium-low heat.
+                </p>
+              </details>
+
+              <details class="table-3d">
+                <summary>Can you freeze it?</summary>
+                <p>
+                  Freeze up to 3 months. Thaw overnight in the fridge and reheat on the stovetop. For best results, freeze without cream
+                  and add cream when reheating.
+                </p>
+              </details>
+            </div>
+          </div>
+        </details>
+      </section>
+
+    </main>
+
+    <aside class="ad-slot ad-slot--right" aria-hidden="true"></aside>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__title">Find Preppy Kitchen</p>
+      <nav class="footer__links" aria-label="Social links">
+        <a href="https://www.youtube.com/channel/UCTvYEid8tmg0jqGPDkehc_Q" target="_blank" rel="noopener noreferrer">📺 YouTube</a>
+        <a href="https://www.instagram.com/PreppyKitchen/" target="_blank" rel="noopener noreferrer">📷 Instagram</a>
+        <a href="https://www.facebook.com/PreppyKitchen/" target="_blank" rel="noopener noreferrer">📘 Facebook</a>
+      </nav>
+      <p class="footer__small">© Your learning project • Tomato soup layout practice</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
